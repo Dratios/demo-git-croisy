@@ -1,6 +1,6 @@
 ﻿# Journal TP 05
 ## Étape 3
-- Prédiction à 13:41 : origin/main
+- Prédiction à 17:08 : origin/main
 ```
 origin	https://github.com/dratios/demo-git-croisy.git (fetch)
 origin	https://github.com/dratios/demo-git-croisy.git (push)
@@ -18,12 +18,12 @@ ssh-origin	git@github.com:dratios/demo-git-croisy.git (fetch)
 ssh-origin	git@github.com:dratios/demo-git-croisy.git (push)
 ```
 ## Étape 7
-- Prédiction à 13:42 : avance rapide
+- Prédiction à 17:17 : avance rapide
 ```
 Already up to date.
 ```
 ## Étape 8
-- Prédiction à 13:43 : sur origin/main, pas encore sur main
+- Prédiction à 17:24 : sur origin/main, pas encore sur main
 ```
 * b2a6088 Add 'T' to README.md
 * 2969861 Ajoute le README
@@ -52,7 +52,7 @@ hint: use 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
 ## Étape 13
-- Prédiction à 13:43 : refus
+- Prédiction à 17:31 : refus
 ```
 To https://github.com/dratios/demo-git-croisy.git
  ! [rejected]        main -> main (stale info)
@@ -93,5 +93,5 @@ Everything up-to-date
 ```
 - Il fallait corriger le message à l'étape 10, avant de publier X.
 ## Étape 18
-- Commit : https://github.com/dratios/demo-git-croisy/commit/18b7ffedb562645783605c9b6973ab8019ca6ea8
+- Commit : https://github.com/dratios/demo-git-croisy/commit/ef86f6202dec396a2af61819a49eadd89c29f3ba
 - Issue : https://github.com/dratios/demo-git-croisy/issues/1
